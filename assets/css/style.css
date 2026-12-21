@@ -566,6 +566,11 @@ img {
     transform: translateX(0.25rem);
 }
 
+/* Bullet points in the journey timeline */
+.resume-points li + li {
+    margin-top: 0.5rem;
+}
+
 /* GitHub link in nav and hero */
 .nav-github {
     display: inline-flex;
