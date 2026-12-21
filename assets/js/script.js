@@ -156,7 +156,7 @@ const sendEmail = (e) => {
 
         contactName.value = '';
         contactEmail.value = '';
-        contactMEssage.value = '';
+        contactMessage.value = '';
 
     }
 };
@@ -174,7 +174,7 @@ const sr = ScrollReveal ({
 sr.reveal(`.home-data`);
 sr.reveal(`.home-img-wrapper`, { delay: 500});
 sr.reveal(`.home-social`, { delay: 600});
-sr.reveal(`.services-card, .mix`, { interval: 100 });
+sr.reveal(`.services-card, .work-card`, { interval: 100 });
 sr.reveal(`.skills-web2, .resume-left, .contact-group`, { origin: 'left' });
 
 sr.reveal(`.skills-web3, .resume-right, .contact-form`, { origin: 'right' });
