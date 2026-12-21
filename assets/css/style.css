@@ -566,6 +566,20 @@ img {
     transform: translateX(0.25rem);
 }
 
+/* Extra skill groups: second row, font icons, white logos in light theme */
+.skills-container {
+    row-gap: 6rem;
+}
+
+.skills-icon {
+    font-size: 40px;
+    color: var(--title-color);
+}
+
+.light-theme .skills-img-mono {
+    filter: invert(1);
+}
+
 /* Full toolkit list under the skill icons */
 .skills-toolkit {
     max-width: 900px;
