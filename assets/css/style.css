@@ -566,6 +566,20 @@ img {
     transform: translateX(0.25rem);
 }
 
+/* Tech stack line and multiple links on project cards */
+.work-stack {
+    color: var(--first-color);
+    font-size: var(--small-font-size);
+    font-weight: var(--font-medium);
+    margin-block: 1rem 1.25rem;
+}
+
+.work-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.75rem;
+}
+
 /* Bullet points in the journey timeline */
 .resume-points li + li {
     margin-top: 0.5rem;
