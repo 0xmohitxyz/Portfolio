@@ -566,6 +566,36 @@ img {
     transform: translateX(0.25rem);
 }
 
+/* GitHub link in nav and hero */
+.nav-github {
+    display: inline-flex;
+    color: var(--title-color);
+    font-size: 1.25rem;
+    transition: color 0.3s;
+}
+
+.nav-github:hover {
+    color: var(--first-color);
+}
+
+.home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.button-outline {
+    align-items: center;
+    column-gap: 0.5rem;
+    background: transparent;
+    color: var(--title-color);
+    box-shadow: inset 0 0 0 2px var(--first-color);
+}
+
+.button-outline:hover {
+    color: var(--white-color);
+}
+
 
 .contact {
     padding-bottom: 8rem;
