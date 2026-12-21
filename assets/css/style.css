@@ -594,11 +594,30 @@ img {
 }
 
 /* Tech stack line and multiple links on project cards */
+.work-description {
+    margin-bottom: 1.25rem;
+}
+
 .work-stack {
     color: var(--first-color);
     font-size: var(--small-font-size);
     font-weight: var(--font-medium);
-    margin-block: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+/* GitHub repo preview cards: show the whole image, not a crop */
+.work-img-contain {
+    object-fit: contain;
+    background-color: #fff;
+}
+
+.contact-link {
+    color: inherit;
+    transition: color 0.3s;
+}
+
+.contact-link:hover {
+    color: var(--first-color);
 }
 
 .work-links {
