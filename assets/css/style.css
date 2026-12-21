@@ -566,6 +566,33 @@ img {
     transform: translateX(0.25rem);
 }
 
+/* Full toolkit list under the skill icons */
+.skills-toolkit {
+    max-width: 900px;
+    margin-top: 5rem;
+}
+
+.skills-list {
+    grid-template-columns: max-content 1fr;
+    gap: 1rem 2.5rem;
+}
+
+.skills-list dt {
+    color: var(--title-color);
+    font-weight: var(--font-semi-bold);
+}
+
+@media screen and (max-width: 576px) {
+    .skills-list {
+        grid-template-columns: 1fr;
+        row-gap: 0.25rem;
+    }
+
+    .skills-list dd {
+        margin-bottom: 1rem;
+    }
+}
+
 /* Tech stack line and multiple links on project cards */
 .work-stack {
     color: var(--first-color);
